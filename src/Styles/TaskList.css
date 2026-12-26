@@ -1,0 +1,75 @@
+.task-container {
+  padding: 35px 50px;
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.task-header h1 {
+  color: #292846;
+  font-size: 28px;
+}
+
+.task-header button {
+  background: #6558e8;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  width: 320px;
+  border-radius: 15px;
+  border: 1px solid #eeeef5;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+  color: #292846;
+  margin-top: 0;
+}
+
+.card p {
+  color: #77768a;
+  line-height: 1.5;
+}
+
+.card h5 {
+  color: #55556a;
+  font-size: 14px;
+  margin: 15px 0;
+}
+
+.task-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.task-actions button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.edit-btn {
+  background: #f0edff;
+  color: #6558e8;
+}
+
+.delete-btn {
+  background: #ffecec;
+  color: #e34d4d;
+}

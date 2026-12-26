@@ -1,0 +1,123 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f8fc;
+  font-family: Arial, sans-serif;
+}
+
+.welcome {
+  font-size: 30px;
+  font-weight: 700;
+  color: #292846;
+  margin: 40px 50px 30px;
+}
+
+/* Summary Cards */
+.summary {
+  display: flex;
+  gap: 25px;
+  margin: 30px 50px;
+}
+
+.summary-card {
+  flex: 1;
+  padding: 25px 30px;
+  background: #ffffff;
+  border-radius: 15px;
+  border: 1px solid #eeeef5;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(101, 88, 232, 0.12);
+}
+
+.summary-card h3 {
+  color: #77768a;
+  font-size: 16px;
+  margin: 0 0 15px;
+}
+
+.summary-card h1 {
+  color: #6558e8;
+  font-size: 34px;
+  margin: 0;
+}
+
+.summary-card:nth-child(2) h1 {
+  color: #e59b35;
+}
+
+.summary-card:nth-child(3) h1 {
+  color: #28a36a;
+}
+
+/* Recent Tasks */
+.recent-tasks {
+  margin: 40px 50px;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.recent-tasks h2 {
+  color: #292846;
+  font-size: 22px;
+  margin: 0 0 20px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 10px;
+  border-bottom: 1px solid #eeeeF5;
+}
+
+.task-item:last-child {
+  border-bottom: none;
+}
+
+.task-item h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #55556a;
+}
+
+.task-item span {
+  background: #f0edff;
+  color: #6558e8;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .welcome {
+    margin: 25px 20px;
+    font-size: 24px;
+  }
+
+  .summary {
+    flex-direction: column;
+    margin: 20px;
+  }
+
+  .recent-tasks {
+    margin: 20px;
+    padding: 18px;
+  }
+
+  .task-item h3 {
+    font-size: 14px;
+  }
+}
